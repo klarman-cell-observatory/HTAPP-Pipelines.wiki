@@ -1,6 +1,6 @@
 This includes both 10Xv2 and 10Xv3 chemistry
 
-**Pipeline** .  
+**Pipeline**  
 3’ sequencing data was processed with 10X’s Cell Ranger pipeline. This is well documented on their website.
 https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/using/count
 
