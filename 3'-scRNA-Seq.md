@@ -27,3 +27,5 @@ https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/l
 Logs for reporting
 Input file(s): fastq files from Cell Ranger mkfastq (provided)
 Output File(s): run_cellranger_count-stderr.log, run_cellranger_count-stdout.log,  run_cellranger_count.log (standard error pipeline, standard out pipeline, standard out/error workflow execution engine).
+
+Other outputs are listed here in the official CellRanger documentation https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/using/count
