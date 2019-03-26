@@ -1,6 +1,6 @@
 * [HTAPP Home](Home)  
 * [3' scRNA-Seq](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/3-scRNA-Seq)  
-  * [Cell Type/State]()  
+  * [Cell Type/State](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/Cell-Type-and-State)  
   * [CNV Calling]()  
   * [Batch Correction]()  
 * [Full transcript scRNA-Seq]()  
