@@ -5,14 +5,16 @@ Within the raw data and processed data workspaces, data from each sample will be
 - **condition** Any biological or technical condition used in collecting this sample. This could be a buffer used, or a flow cytometry sorting gate. If there is no special condition, the label “none” can be used.
 - **channel** This is used to designate which 10x channel (up to 8 different channels on a Chromium chip) this sample was run on, and is useful when multiple 10x channels are run for the same biological sample. The channel number must be an integer. If there is only a single channel, label this as channel1. So for example, if two channels of HTAPP-100-SMP-200 were run in buffer condition BUFA, the sample names are HTAPP-100-SMP-200_BUFA_channel1 and HTAPP-100-SMP-200_BUFA_channel2.
 
-10x raw data workspace
+**10x raw data workspace**is 
 fastq_tumor/
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;HTAPP-nnn-SMP-nnn_10x/
+&nbsp;&nbsp;&nbsp;&nbsp;HTAPP-nnn-SMP-nnn_10x/
 
-    HTAPP-nnn-SMP-nnn_conditionA_channel1/
-    HTAPP-nnn-SMP-nnn_conditionA_channel2/
-    HTAPP-nnn-SMP-nnn_conditionB_channel1/
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;HTAPP-nnn-SMP-nnn_conditionA_channel1/
+    
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;HTAPP-nnn-SMP-nnn_conditionA_channel2/
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;HTAPP-nnn-SMP-nnn_conditionB_channel1/
 
 10x processed data workspace
 counts_tumor/
