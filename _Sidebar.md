@@ -1,4 +1,7 @@
-* [HTAPP Home](Home)  
+* [HTAPP Home](Home) 
+* [Storage](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/3'-scRNA-Seq)
+ * [Raw Data and Processed Data Workspaces](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/3'-scRNA-Seq)
+ * [Workspaces Organization](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/3'-scRNA-Seq)
 * [3' scRNA-Seq](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/3'-scRNA-Seq)  
   * [Cell Type/State](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/Cell-Type-and-State)  
   * [CNV Calling](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/CNV-Calling)  
