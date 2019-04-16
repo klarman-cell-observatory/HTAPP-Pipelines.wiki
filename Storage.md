@@ -1,1 +1,1 @@
-temp
+Each tumor will receive its own set of FireCloud workspaces. Within each tumor workspace, all raw and processed data will be stored in Google Cloud Storage buckets. Raw sequencing data (bcl files) will remain on the Broad premises. After 6 months, the Broad Genomics Platform aligns these bcl files to a reference genome, and archives the resulting BAM file in a Google Cloud Storage bucket. Metadata from Illumina describing the sequencing run is not stored. 
