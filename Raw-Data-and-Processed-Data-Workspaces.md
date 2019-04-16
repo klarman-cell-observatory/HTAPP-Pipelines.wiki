@@ -17,16 +17,17 @@ fastq_tumor/
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;HTAPP-nnn-SMP-nnn_conditionB_channel1/
 
-10x processed data workspace
+**10x processed data workspace**
+
 counts_tumor/
-HTAPP-nnn-SMP-nnn_10x/
-	HTAPP-nnn-SMP-nnn_conditionA_channel1/
-HTAPP-nnn-SMP-nnn_conditionA_channel2
-	HTAPP-nnn-SMP-nnn_conditionB_channel1/
+&nbsp;&nbsp;&nbsp;&nbsp;HTAPP-nnn-SMP-nnn_10x/
+	
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;HTAPP-nnn-SMP-nnn_conditionA_channel1/
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;HTAPP-nnn-SMP-nnn_conditionA_channel2
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;HTAPP-nnn-SMP-nnn_conditionB_channel1/
+
 results_tumor/
-HTAPP-nnn-SMP-nnn_10x/
 
-li {list-style-type: none;}
-
-  * hi
-  * there
+&nbsp;&nbsp;&nbsp;&nbsp;HTAPP-nnn-SMP-nnn_10x/
