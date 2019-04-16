@@ -7,6 +7,7 @@ Within the raw data and processed data workspaces, data from each sample will be
 
 10x raw data workspace
 fastq_tumor/
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;HTAPP-nnn-SMP-nnn_10x/
 
     HTAPP-nnn-SMP-nnn_conditionA_channel1/
