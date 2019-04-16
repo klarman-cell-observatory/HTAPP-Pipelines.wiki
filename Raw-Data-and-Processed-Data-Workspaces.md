@@ -20,6 +20,7 @@ fastq_tumor/
 **10x processed data workspace**
 
 counts_tumor/
+
 &nbsp;&nbsp;&nbsp;&nbsp;HTAPP-nnn-SMP-nnn_10x/
 	
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;HTAPP-nnn-SMP-nnn_conditionA_channel1/
