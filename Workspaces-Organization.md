@@ -1,1 +1,1 @@
-temp
+The raw data and processed data for each tumor will be kept in two separate workspaces (Google Cloud Storage buckets). This will allow us to grant specific access to user groups that only want either the raw data (fastq workspace) or the processed data (counts and results workspace).
