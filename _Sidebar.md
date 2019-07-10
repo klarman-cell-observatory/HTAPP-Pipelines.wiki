@@ -9,4 +9,5 @@
 * [Full transcript scRNA-Seq]()  
   * [Cell Type/State](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/Cell-Type-and-State)  
   * [CNV Calling](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/CNV-Calling)  
-  * [Batch Correction](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/Batch-Affect-Correction)  
+  * [Batch Correction](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/Batch-Affect-Correction)
+* [Data Analysis Pipeline (scCloudy)](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/Data-Analysis-Pipeline)
