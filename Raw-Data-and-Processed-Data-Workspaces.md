@@ -25,7 +25,7 @@ counts_tumor/
 	
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;HTAPP-nnn-SMP-nnn_conditionA_channel1/
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;HTAPP-nnn-SMP-nnn_conditionA_channel2
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;HTAPP-nnn-SMP-nnn_conditionA_channel2/
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;HTAPP-nnn-SMP-nnn_conditionB_channel1/
 
