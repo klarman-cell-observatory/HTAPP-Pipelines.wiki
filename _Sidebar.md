@@ -11,3 +11,4 @@
   * [CNV Calling](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/CNV-Calling)  
   * [Batch Correction](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/Batch-Affect-Correction)
 * [Data Analysis Pipeline (scCloud)](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/Data-Analysis-Pipeline)
+* [Spatial Analysis](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/spatial-analysis)
