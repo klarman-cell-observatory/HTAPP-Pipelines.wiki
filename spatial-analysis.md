@@ -1,0 +1,1 @@
+As a part of the spatial analysis of the Human Tumor Atlas Pilot Project, ExSeq was used. Details on the pipeline are found [here](https://github.com/dgoodwin208/ExSeqProcessing/wiki).
