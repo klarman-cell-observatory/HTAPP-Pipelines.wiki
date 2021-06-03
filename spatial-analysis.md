@@ -5,4 +5,4 @@ As a part of the spatial analysis of the Human Tumor Atlas Pilot Project, multip
 **MIBI:** Details on the pipeline are found [here](https://github.com/lkeren/MIBIAnalysis).   
 **CODEX:** Details on the pipeline are found [here](https://github.com/nolanlab/CODEX).   
 **Slide-Seq:** Details coming!   
-**MERFISH:** Detials coming!   
+**MERFISH:** Details on the pipeline are found [here](https://github.com/emanuega/MERlin).   
