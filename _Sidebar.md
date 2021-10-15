@@ -6,5 +6,5 @@
 * [scRNA-Seq Analysis](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/scRNA-Seq%20Analysis)  
   * [Cell Type/State](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/Cell-Type-and-State)  
   * [CNV Calling](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/CNV-Calling)  
-  * [Batch Correction](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/Batch-Affect-Correction)  
+  * [Batch Correction](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/Batch-Effect-Correction)  
 * [Spatial Analysis](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/spatial-analysis)
