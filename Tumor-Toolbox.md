@@ -1,0 +1,7 @@
+We have summarized our experimental processing and computational analysis workflows in our publication titled "A single-cell and single-nucleus RNA-Seq toolbox for fresh and frozen human tumors". [Paper link.](​https://www.nature.com/articles/s41591-020-0844-1)
+
+Abstract: 
+Single-cell genomics is essential to chart tumor ecosystems. Although single-cell RNA-Seq (scRNA-Seq) profiles RNA from cells dissociated from fresh tumors, single-nucleus RNA-Seq (snRNA-Seq) is needed to profile frozen or hard-to-dissociate tumors. Each requires customization to different tissue and tumor types, posing a barrier to adoption. Here, we have developed a systematic toolbox for profiling fresh and frozen clinical tumor samples using scRNA-Seq and snRNA-Seq, respectively. We analyzed 216,490 cells and nuclei from 40 samples across 23 specimens spanning eight tumor types of varying tissue and sample characteristics. We evaluated protocols by cell and nucleus quality, recovery rate and cellular composition. scRNA-Seq and snRNA-Seq from matched samples recovered the same cell types, but at different proportions. Our work provides guidance for studies in a broad range of tumors, including criteria for testing and selecting methods from the toolbox for other tumors, thus paving the way for charting tumor atlases.
+
+Detailed analysis figures for each tumor included in this publication can be found [here.](https://tumor-toolbox.broadinstitute.org/)
+
