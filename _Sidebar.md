@@ -1,4 +1,5 @@
 * [HTAPP Home](Home) 
+$ [About HTAPP](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/About-HTAPP)
 * [Tumor Toolbox](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/Tumor-Toolbox)
 * [Data](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/Data)
   * [Raw Data and Processed Data Workspaces](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/Raw-Data-and-Processed-Data-Workspaces)
