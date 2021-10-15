@@ -1,4 +1,4 @@
-The data is stored at with the Human Tumor Atlas Network's Data Coordinating Center ([HTAN DCC](https://humantumoratlas.org/htan-dcc/)). 
+The data is stored at with the Human Tumor Atlas Network's Data Coordinating Center ([HTAN DCC](https://humantumoratlas.org/htan-dcc/)). The different types and levels of RNA-Seq data are described [here](https://data.humantumoratlas.org/standard/rnaseq).
 
 During processing at the Broad Institute, each tumor received its own set of Terra workspaces (https://terra.bio/). Raw sequencing data (bcl files) remained on the Broad premises and are ultimately archived. The Terra workspaces stored data for 3’ scRNA-seq (10x) and full transcript scRNA-seq (SMART-seq2) data. The raw data and processed data for each tumor was kept in two separate workspaces (Google Cloud Storage buckets) , which allowed us to grant specific access to user groups that only want either the raw data (fastq workspace) or the processed data (counts and results workspace). 
 
