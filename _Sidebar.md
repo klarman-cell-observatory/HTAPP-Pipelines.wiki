@@ -2,7 +2,7 @@
 * [Tumor Toolbox](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/Tumor-Toolbox)
 * [Data](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/Data)
 * [Single Cell Pipelines](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/Single-Cell-Pipelines)
-* [Data Analysis Pipeline (Cumulus)](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/Data-Analysis-Pipeline)
+* [scRNA Seq Preprocessing](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/Data-Analysis-Pipeline)
 * [scRNA-Seq Analysis](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/3'-scRNA-Seq)  
   * [Cell Type/State](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/Cell-Type-and-State)  
   * [CNV Calling](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/CNV-Calling)  
