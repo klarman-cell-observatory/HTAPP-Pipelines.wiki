@@ -3,7 +3,7 @@
 * [Single Cell and Spatial Data](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/Data)
 * [Single Cell Pipelines](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/Single-Cell-Pipelines)
 * [scRNA-Seq Preprocessing](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/scRNA-Seq%20Preprocessing)
-* [scRNA-Seq Analysis](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/3'-scRNA-Seq)  
+* [scRNA-Seq Analysis](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/scRNA-Seq%20Analysis)  
   * [Cell Type/State](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/Cell-Type-and-State)  
   * [CNV Calling](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/CNV-Calling)  
   * [Batch Correction](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/Batch-Affect-Correction)  
