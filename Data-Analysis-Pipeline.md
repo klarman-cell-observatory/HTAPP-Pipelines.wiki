@@ -1,3 +1,5 @@
+To go from raw sequencing data to gene counts or expression matrices, all samples were initially processed using [Cumulus](https://github.com/klarman-cell-observatory/cumulus). We ran Cumulus using the [Terra Cloud platform](https://app.terra.bio/).
+
 **Pipeline**  
 3’ sequencing data was processed with 10X’s Cell Ranger pipeline. This is well documented on their website.  
 https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/using/count
