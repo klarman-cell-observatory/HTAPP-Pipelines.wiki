@@ -1,1 +1,1 @@
-Each tumor received its own set of Terra workspaces (https://terra.bio/). Within each tumor workspace, all raw and processed data is stored in Google Cloud Storage buckets, and we created separate workspaces for the raw (fastq) and processed (counts matrices, etc.) data to facilitate sharing of processed data. Raw sequencing data (bcl files) remain on the Broad premises and are ultimately archived. 
+Each tumor received its own set of Terra workspaces (https://terra.bio/). Raw sequencing data (bcl files) remain on the Broad premises and are ultimately archived. 
