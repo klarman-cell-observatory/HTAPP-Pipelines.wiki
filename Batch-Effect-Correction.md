@@ -1,5 +1,1 @@
-[LIGER](https://github.com/klarman-cell-observatory/covid19-autopsy/blob/main/Sub-Clustering/covid19_epithelial_fibroblast_cluster_github.Rmd)
-
-[Harmony](https://github.com/immunogenomics/harmony)
-
-[CONOS](https://github.com/kharchenkolab/conos)
+In our sn/scRNA-Seq methods toolbox paper, we integrated patient datasets using the Canonical Correlation Analysis and dynamic time warping algorithm implemented in [Seurat v2](https://www.nature.com/articles/nbt.4096) in order to identify shared cell types. There are many other available algorithms and three others we commonly use include: [LIGER](https://github.com/klarman-cell-observatory/covid19-autopsy/blob/main/Sub-Clustering/covid19_epithelial_fibroblast_cluster_github.Rmd) (example on [COVID-19 lung tissue]()), [Harmony](https://github.com/immunogenomics/harmony), and [CONOS](https://github.com/kharchenkolab/conos).
