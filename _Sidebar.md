@@ -1,6 +1,6 @@
 * [HTAPP Home](Home) 
 * [Tumor Toolbox](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/Tumor-Toolbox)
-* [Data](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/Data)
+* [Single Cell and Spatial Data](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/Data)
 * [Single Cell Pipelines](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/Single-Cell-Pipelines)
 * [scRNA Seq Preprocessing](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/Data-Analysis-Pipeline)
 * [scRNA-Seq Analysis](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/3'-scRNA-Seq)  
