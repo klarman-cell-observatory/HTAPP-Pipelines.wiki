@@ -1,6 +1,6 @@
 All samples were processed using single-cell pipelines in [Cumulus](https://github.com/klarman-cell-observatory/cumulus) that were run through the [Terra cloud platform environment](https://app.terra.bio/). We used Cumulus to carry out both data pre-processing (raw sequencing data to gene expression matrices) and analysis (gene expression matrices to cell type identification), and full documentation is available [here](https://cumulus.readthedocs.io/en/stable/).
 
-Full-length transcriptome scRNA-Seq data (SMART-Seq2) was processed using [bcl2fastq](https://cumulus.readthedocs.io/en/stable/bcl2fastq.html) and the [SMART-Seq2 workflow](https://cumulus.readthedocs.io/en/stable/smart_seq_2.html) documented [here](https://cumulus.readthedocs.io/en/stable/smart_seq_2.html)
+Full-length transcriptome scRNA-Seq data (SMART-Seq2) was processed using [bcl2fastq](https://cumulus.readthedocs.io/en/stable/bcl2fastq.html) and the [SMART-Seq2 workflow](https://portal.firecloud.org/?return=terra#methods/cumulus/smartseq2/) documented [here](https://cumulus.readthedocs.io/en/stable/smart_seq_2.html)
 
 3'-scRNA-Seq data (10x) was processed using the [cellranger workflow](https://portal.firecloud.org/?return=terra#methods/scCloud/cellranger_workflow/) documented [here](https://cumulus.readthedocs.io/en/stable/cellranger/index.html)
 
