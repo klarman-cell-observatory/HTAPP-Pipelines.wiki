@@ -1,5 +1,9 @@
 All samples were processed using single-cell pipelines in [Cumulus](https://github.com/klarman-cell-observatory/cumulus) that were run through the [Terra cloud platform environment](https://app.terra.bio/). We used Cumulus to carry out both data pre-processing (raw sequencing data to gene expression matrices) and analysis (gene expression matrices to cell type identification), and full documentation is available [here](https://cumulus.readthedocs.io/en/stable/).
 
+[SMART-Seq2 documentation](https://cumulus.readthedocs.io/en/stable/smart_seq_2.html)
+
+3'-scRNA-Seq data (10x) was processed using the [cellranger workflow](https://portal.firecloud.org/?return=terra#methods/scCloud/cellranger_workflow/) documented [here](https://cumulus.readthedocs.io/en/stable/cellranger/index.html)
+
 **Pipeline**  
 3’ sequencing data was processed with 10X’s Cell Ranger pipeline. This is well documented on their website.  
 https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/using/count
