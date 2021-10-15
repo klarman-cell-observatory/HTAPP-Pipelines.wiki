@@ -1,4 +1,4 @@
-All samples were processed using single-cell pipelines in [Cumulus](https://github.com/klarman-cell-observatory/cumulus) that were run through the [Terra cloud platform environment](https://app.terra.bio/). We used Cumulus to carry out both data pre-processing (raw sequencing data to gene expression matrices) and analysis (gene expression matrices to cell type identification) and full documentation is available [here](https://cumulus.readthedocs.io/en/stable/).
+All samples were processed using single-cell pipelines in [Cumulus](https://github.com/klarman-cell-observatory/cumulus) that were run through the [Terra cloud platform environment](https://app.terra.bio/). We used Cumulus to carry out both data pre-processing (raw sequencing data to gene expression matrices) and analysis (gene expression matrices to cell type identification), and full documentation is available [here](https://cumulus.readthedocs.io/en/stable/).
 
 **Pipeline**  
 3’ sequencing data was processed with 10X’s Cell Ranger pipeline. This is well documented on their website.  
