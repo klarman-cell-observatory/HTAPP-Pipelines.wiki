@@ -1,1 +1,1 @@
-Coming Soon!
+We infer copy number variation from each patient's tumor scRNA-Seq data using the [inferCNV package](https://github.com/broadinstitute/infercnv/wiki).
