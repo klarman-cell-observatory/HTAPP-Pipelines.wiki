@@ -1,4 +1,4 @@
-As a part of the spatial analysis of the Human Tumor Atlas Pilot Project, multiple assays were used. Please see below links to support for different assay pipelines.
+Multiple spatial assays were used as part of the Human Tumor Atlas Pilot Project. Please see the links below for descriptions of the different assay pipelines.
 
 ## Assays
 **ExSeq:** Details on the pipeline are found [here](https://github.com/dgoodwin208/ExSeqProcessing/wiki).   
