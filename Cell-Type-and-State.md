@@ -1,3 +1,3 @@
-Link to HTAPP methods toolbox paper cell type calling
+The [tumor toolbox paper]() describes how we annotate cell types and example code is [here]().
 
-Link to Caroline Porter topic modeling code
+In addition to cell types, we also want to identify cell states or gene expression programs, such as the cytotoxicity program in T cells or the type-I interferon response across multiple immune cell types. To identify cell states or programs, the genes contributing to those programs, and how much each program is expressed in each single cell, we commonly use either non-negative matrix factorization (NMF) or topic modeling. An example of using NMF to identify cell states in COVID-19 lung epithelial cells and fibroblasts is [here](https://github.com/klarman-cell-observatory/covid19-autopsy/blob/main/Sub-Clustering/covid19_epithelial_fibroblast_cluster_github.Rmd), and an example of using topic modeling to identify cell states in intestinal immune cells is [here](https://bitbucket.org/jerry00/mouse_small_intestine_immune_cell_atlas/src/master/script/topicModeling_PP.R).
