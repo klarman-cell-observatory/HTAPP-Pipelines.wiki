@@ -1,7 +1,6 @@
 * [HTAPP Home](Home) 
 * [Tumor Toolbox](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/Tumor-Toolbox)
 * [Data](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/Data)
-  * [Raw Data and Processed Data Workspaces](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/Raw-Data-and-Processed-Data-Workspaces)
 * [3' scRNA-Seq](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/3'-scRNA-Seq)  
   * [Cell Type/State](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/Cell-Type-and-State)  
   * [CNV Calling](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/CNV-Calling)  
