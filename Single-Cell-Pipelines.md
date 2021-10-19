@@ -1,5 +1,11 @@
-Here we share our pipelines for processing and analyzing single cell and single nucleus RNA-Seq data. 
+We provide here our most up to date pipelines for processing and analyzing single cell and single nucleus RNA-Seq data. Our pipelines utilize  Terra and Cumulus to carry out the processing steps. You can read more about our updated pipelines in our recent [COVID-19 paper](https://www.nature.com/articles/s41586-021-03570-8). 
 
-Link to Caroline python script.
+Our pipeline includes a python script to facilitate rapid execution of the following steps: 
+* Cellranger mkfastq (for demultiplexing the sequencing data to fastq files)
+* Cellranger count (for generating the raw counts matrix) 
+* Cellbender remove-background (for removing ambient RNA and empty droplets) 
+* Cumulus pegasus (for data preprocessing and early analyses) 
 
-All data analysis for scRNA-seq (both 3' and full transcript) were performed with a cloud-based pipeline scCloudy. This pipeline can be run in the cloud in the Terra environment by any scientist. Additionally, it can be downloaded and ran on local (NFS), SGE, and LSF infrastructure using the Cromwell execution engine. scCloudy is written in a GA4GH compliant workflow language (WDL) and produces GA4GH compliant outputs (when they exist). General documentation for the use of the pipeline can be found here. To download please clone this repository.
+The python script is intended to be run from a compute cluster and generates directories on both your local cluster and in the Google Bucket linked to your Terra Workspace. The script utilizes a master tracking sheet and stores input files for the steps listed above on both your cluster and in your Google Bucket. The script will generate commands you can use to run Cellranger mfkastq, Cellranger count, Cellbender remove-background and cumulus right from your command line, or files you can use to run these steps with the user interface on Terra. 
+
+[Python script and example files]().
