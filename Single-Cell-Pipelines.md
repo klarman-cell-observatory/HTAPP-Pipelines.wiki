@@ -1,4 +1,4 @@
-We provide here our most up to date pipelines for processing and analyzing single cell and single nucleus RNA-Seq data. Our pipelines utilize  Terra and Cumulus to carry out the processing steps. You can read more about our updated pipelines in our recent [COVID-19 paper](https://www.nature.com/articles/s41586-021-03570-8). 
+We provide here our most up to date pipelines for processing and analyzing single cell and single nucleus RNA-Seq data. Our pipelines utilize [Cumulus](https://github.com/klarman-cell-observatory/cumulus) and the [Terra cloud platform environment](https://app.terra.bio/). You can read more about our updated pipelines in our recent [COVID-19 paper](https://www.nature.com/articles/s41586-021-03570-8). 
 
 Our pipeline includes a python script to facilitate rapid execution of the following steps: 
 * Cellranger mkfastq (for demultiplexing the sequencing data to fastq files)
