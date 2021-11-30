@@ -8,4 +8,4 @@
   * [CNV Calling](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/CNV-Calling)  
   * [Batch Correction](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/Batch-Effect-Correction)  
 * [Spatial Analysis](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/spatial-analysis)
-* [Power Analysis]()
+* [Power Analysis](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/Power-Analysis)
