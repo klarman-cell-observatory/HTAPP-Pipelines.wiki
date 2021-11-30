@@ -1,2 +1,1 @@
-CellPhoneDB in COVID-19 paper?
-https://github.com/matanhofree/crc-immune-hubs
+We developed a method that infers cell-cell interactions by looking for covariation of transcriptional programs across different cell types and applied it to [human MMRd and MMRp CRC](https://github.com/matanhofree/crc-immune-hubs).
