@@ -9,5 +9,6 @@
   * [Batch Correction](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/Batch-Effect-Correction)
 * [Differences in Cell Type Composition](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/Quantifying-Differences-in-Cell-Type-Compositions)
 * [Cell-Cell Interactions](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/Inference-of-cell-cell-interactions)
+* [Deconvolution of Bulk RNA-Seq](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/Deconvolution-of-Bulk-RNA-Seq)
 * [Spatial Analysis](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/spatial-analysis)
 * [Power Analysis](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/wiki/Power-Analysis)
