@@ -10,4 +10,4 @@ The python script is intended to be run from a compute cluster and generates dir
 
 [Python script to run entire pipeline](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/blob/master/HTAPP_methods_toolbox/make_terra_multipleflowcells_example.py) and [required input sample tracking sheet](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/blob/master/HTAPP_methods_toolbox/sampletracking_example.csv).
 
-We also provide the sample sheets and json files created by the python script in the [main folder](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/tree/master/HTAPP_methods_toolbox). json files are named input\*json and sample sheets are named samplesheet\*csv.
+In the [main folder](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/tree/master/HTAPP_methods_toolbox), we also provide the sample sheets and json files created by the python script . json files are named input\*json and sample sheets are named samplesheet\*csv.
