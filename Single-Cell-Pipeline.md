@@ -8,4 +8,4 @@ Our pipeline includes a python script to facilitate rapid execution of the follo
 
 The python script is intended to be run from a compute cluster and generates directories on both your local cluster and in the Google Bucket linked to your Terra Workspace. The script utilizes a master tracking sheet and stores input files for the steps listed above on both your cluster and in your Google Bucket. The script will generate commands you can use to run Cellranger mfkastq, Cellranger count, Cellbender remove-background and cumulus right from your command line, or files you can use to run these steps with the user interface on Terra. 
 
-[Python script and example files](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/blob/master/HTAPP_methods_toolbox/make_terra_multipleflowcells_example.py).
+[Python script to run entire pipeline](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/blob/master/HTAPP_methods_toolbox/make_terra_multipleflowcells_example.py) and [required input sample tracking sheet](https://github.com/klarman-cell-observatory/HTAPP-Pipelines/blob/master/HTAPP_methods_toolbox/sampletracking_example.csv).
